@@ -34,3 +34,13 @@
 - 正例は1500枚ほど（負例は50000枚ほど）
 - 正例（ガン患者）は、胸のある領域だけ写すので、左右の画像（laterality=L/R) があるとは限らない --> 左右で学習する必要はないかも？
 　　- 印象として、片方だけを数枚、という感じ
+
+- 白色背景
+![image](https://user-images.githubusercontent.com/19812756/216732938-d7ac30ff-302c-4bb1-85dd-07d9ba76f86a.png)
+- 黒色背景
+![image](https://user-images.githubusercontent.com/19812756/216732999-b1f64607-a930-4dbc-865d-25979d9b94d3.png)
+
+- 分かりやすいガンデータ
+![image](https://user-images.githubusercontent.com/19812756/216733040-ec68a34c-42b7-40d0-9767-575adf9a4fa8.png)
+
+
