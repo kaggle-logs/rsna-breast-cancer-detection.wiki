@@ -11,3 +11,7 @@
 `from sklearn.model_selection import kFold` でインポートできる。データを k 分割してその **インデックス** を返す。
 
 ![image](https://user-images.githubusercontent.com/19812756/218231913-391bcac8-214e-45a4-8668-52985b2587ff.png)
+
+## Group KFold
+
+sklearn の kFold を使って group k-fold を再現する。
