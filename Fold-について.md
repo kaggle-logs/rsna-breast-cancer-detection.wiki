@@ -15,3 +15,4 @@
 ## Group KFold
 
 sklearn の kFold を使って group k-fold を再現する。
+- https://github.com/ghmagazine/kagglebook/blob/master/ch05/ch05-01-validation.py
