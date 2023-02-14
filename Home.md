@@ -1,1 +1,4 @@
-Welcome to the rsna-breast-cancer-detection wiki!
+
+- automatic mixed precision（AMP　）：混合精度学習
+  - FP32（32-bit浮動小数点）ではなく、FP16で計算させることでメモリ効率を向上させ学習速度を早めるもの
+  - 計算制度が必要な場合は使ってはならない（単純に精度が半分になる）
