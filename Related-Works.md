@@ -9,10 +9,10 @@
 ![image](https://user-images.githubusercontent.com/19812756/219905611-c6fecf2c-7add-49b2-b83c-888d8b74ebca.png)
 
 - https://www.kaggle.com/datasets/hengck23/for-tpu-efficientb4-debug
-を見ると（この人はLB〜0.5くらい）、
-- batch_size = 32
-- epoch = 13
-  -  pfbeta : 
+を見ると、
+  - batch_size = 32
+  - epoch = 13
+    -  pfbeta : 
 
 <img src="https://user-images.githubusercontent.com/19812756/219665892-3d387e22-e977-4e77-950e-7251a5796eae.png"> 
 
