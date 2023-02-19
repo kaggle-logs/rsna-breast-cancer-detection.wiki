@@ -6,7 +6,7 @@
   - ResNeXt か EfficientNet を使っている
   - GPUは40GBのつよつよ（1024x1024も普通に学習できている）
 
-<img src="https://user-images.githubusercontent.com/19812756/219905611-c6fecf2c-7add-49b2-b83c-888d8b74ebca.png" width=500>
+<img src="https://user-images.githubusercontent.com/19812756/219905611-c6fecf2c-7add-49b2-b83c-888d8b74ebca.png" width=700>
 
 - https://www.kaggle.com/datasets/hengck23/for-tpu-efficientb4-debug
 を見ると、
