@@ -1,5 +1,12 @@
 - https://www.kaggle.com/code/hengck23/notebooke04a738685
 
+### LB=0.58 
+
+- LB=0.58のモデル
+  - ResNeXt か EfficientNet を使っている
+  - GPUは40GBのつよつよ（1024x1024も普通に学習できている）
+
+![image](https://user-images.githubusercontent.com/19812756/219905611-c6fecf2c-7add-49b2-b83c-888d8b74ebca.png)
 
 - https://www.kaggle.com/datasets/hengck23/for-tpu-efficientb4-debug
 を見ると（この人はLB〜0.5くらい）、
